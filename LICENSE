@@ -1,0 +1,86 @@
+RESEARCH EVALUATION LICENSE
+Version 1.0 — 14 December 2026
+
+Copyright (c) 2026 cxclrfx
+All rights reserved.
+
+1. SCOPE
+
+This license applies to the paper, source code, figures, data, documentation,
+and all other original materials contained in this repository (collectively,
+the "Materials"), except where a file expressly states otherwise.
+
+The Materials are proprietary. They are not open-source software and are not
+offered under an open-content license.
+
+2. LIMITED PERMISSION
+
+Subject to full compliance with this license, the copyright holder grants each
+recipient a personal, non-exclusive, non-transferable, non-sublicensable,
+royalty-free permission to:
+
+a. access and read the Materials;
+b. make local copies reasonably necessary for private inspection;
+c. execute the unmodified verification code solely to reproduce or evaluate
+   the results reported in the accompanying publication; and
+d. cite the publication and accurately describe its reported results, provided
+   that appropriate attribution to cxclrfx and a link to this repository are
+   included.
+
+3. RESTRICTIONS
+
+Except with prior written permission from the copyright holder, no permission
+is granted to:
+
+a. modify, adapt, translate, or create derivative works from the Materials;
+b. distribute, republish, mirror, sublicense, sell, rent, or otherwise make the
+   Materials, or any modified version of them, available to another party;
+c. incorporate the Materials into any product, service, software package,
+   dataset, benchmark collection, training material, audit deliverable, or
+   commercial or paid activity;
+d. use the Materials to train, fine-tune, or improve an artificial-intelligence
+   or machine-learning system;
+e. remove or alter any copyright, attribution, integrity, or provenance notice;
+   or
+f. represent the Materials or their results as the work of another author.
+
+4. PLATFORM-SPECIFIC RIGHTS
+
+If this repository is made public, GitHub's Terms of Service may permit
+platform-specific viewing and forking. Such platform functionality does not
+grant any additional right to use, modify, distribute, commercialize, or
+republish the Materials outside the rights expressly stated in this license.
+
+5. RESERVED RIGHTS
+
+All rights not expressly granted are reserved. No patent, trademark, trade
+secret, know-how, or other intellectual-property license is granted. No
+permission is granted with respect to undisclosed methods, internal formulas,
+private source materials, or other non-public information.
+
+The limited permission in Section 2 terminates automatically upon breach of
+this license. After termination, the recipient must cease all use of the
+Materials and delete all copies under the recipient's control, except where
+retention is required by applicable law.
+
+6. THIRD-PARTY MATERIALS
+
+Third-party software, libraries, names, trademarks, and other third-party
+materials remain subject to their respective terms and rights. This license
+does not expand or replace those terms.
+
+7. OTHER USES
+
+Permission for commercial use, redistribution, modification, incorporation
+into another work, or any other use outside Section 2 requires a separate
+written license from the copyright holder. Requests may be made through the
+repository owner.
+
+8. DISCLAIMER
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF ACCURACY, MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGE, OR OTHER LIABILITY ARISING FROM OR RELATED TO THE MATERIALS OR THEIR
+USE.

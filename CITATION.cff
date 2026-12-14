@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preferred publication and this repository."
+title: "Typed Semantic Transport of Mixed Observable Annotations in Quantum Circuit Transpilation"
+type: software
+authors:
+  - name: "cxclrfx"
+    affiliation: "Independent Researcher"
+version: "1.1"
+date-released: "2026-12-14"
+repository-code: "https://github.com/cxclrfx/typed-observable-transport"
+keywords:
+  - quantum computing
+  - quantum compiler
+  - quantum circuits
+  - transpiler
+  - stabilizer circuits
+  - Clifford group
+  - Pauli frame
+  - Pauli tracking
+  - quantum error correction
+  - intermediate representation
+  - equivalence checking
+  - compiler correctness
+  - formal verification
+  - semantic correctness
+  - reproducible research
+  - Python
+  - Stim
+preferred-citation:
+  type: article
+  title: "Typed Semantic Transport of Mixed Observable Annotations in Quantum Circuit Transpilation"
+  authors:
+    - name: "cxclrfx"
+      affiliation: "Independent Researcher"
+  year: 2026
+

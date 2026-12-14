@@ -1,0 +1,79 @@
+{
+  "certificate": "typed-observable-transport-v1",
+  "checks": [
+    {
+      "cases": 288,
+      "failed": 0,
+      "name": "single_qubit_clifford_round_trip",
+      "observations": {
+        "basis_changes": 192,
+        "exactly_unchanged": 48,
+        "naive_unchanged_is_wrong": 240,
+        "sign_only_changes": 48
+      },
+      "passed": 288
+    },
+    {
+      "cases": 3456,
+      "failed": 0,
+      "name": "clifford_composition_law",
+      "observations": {},
+      "passed": 3456
+    },
+    {
+      "cases": 54,
+      "failed": 0,
+      "name": "swap_permutation_round_trip",
+      "observations": {
+        "naive_unchanged_is_wrong": 36
+      },
+      "passed": 54
+    },
+    {
+      "cases": 324,
+      "failed": 0,
+      "name": "mixed_target_record_shift",
+      "observations": {
+        "naive_type_corruptions": 324
+      },
+      "passed": 324
+    },
+    {
+      "cases": 23,
+      "failed": 0,
+      "name": "typed_dependency_support",
+      "observations": {},
+      "passed": 23
+    },
+    {
+      "cases": 3456,
+      "failed": 0,
+      "name": "composed_transport_inverse",
+      "observations": {},
+      "passed": 3456
+    }
+  ],
+  "reproducibility": {
+    "python": "standard library only",
+    "script": "typed_observable_transport_verification.py",
+    "script_sha256": "b2424b30468b23b6f4313a8ea1ef5b90135b4b1070ad734b4698ad7f7899b6ac"
+  },
+  "scope": {
+    "single_qubit_clifford_elements": 24,
+    "target_domains": [
+      "measurement_record",
+      "signed_single_qubit_pauli"
+    ],
+    "transport_operations": [
+      "record_shift",
+      "clifford_conjugation",
+      "qubit_permutation"
+    ]
+  },
+  "summary": {
+    "failed": 0,
+    "passed": 7601,
+    "status": "PASS",
+    "total_cases": 7601
+  }
+}
